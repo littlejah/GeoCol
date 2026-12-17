@@ -1,0 +1,35 @@
+*3D Service*;NULL;NULL;NULL;0
+алевролит;NULL;NULL;NULL;1
+андезит;NULL;NULL;NULL;1
+аргиллит;NULL;NULL;NULL;1
+глина;NULL;NULL;NULL;2
+болото;NULL;NULL;NULL;1
+галька;NULL;NULL;NULL;2
+доломит;NULL;NULL;NULL;1
+гнейс 1;NULL;NULL;NULL;1
+гнейс 2;NULL;NULL;NULL;1
+гравий;NULL;NULL;NULL;1
+гранит;NULL;NULL;NULL;1
+диорит;NULL;NULL;NULL;1
+известняк;NULL;NULL;NULL;1
+ил;NULL;NULL;NULL;1
+дресва;NULL;NULL;NULL;2
+кварцит;NULL;NULL;NULL;1
+лесс;NULL;NULL;NULL;1
+мел;NULL;NULL;NULL;1
+мергель;NULL;NULL;NULL;1
+насыпной грунт;NULL;NULL;NULL;1
+песок крупный;NULL;NULL;NULL;1
+песок мелкий;NULL;NULL;NULL;1
+песок пылеватый;NULL;NULL;NULL;1
+опока;NULL;NULL;NULL;1
+песок гравелистый;NULL;NULL;NULL;1
+песок средний;NULL;NULL;NULL;1
+песчаник;NULL;NULL;NULL;1
+торф;NULL;NULL;NULL;1
+супесь;NULL;NULL;NULL;1
+супесь моренная;NULL;NULL;NULL;1
+суглинок моренный;NULL;NULL;NULL;1
+суглинок;NULL;NULL;NULL;1
+сиенит;NULL;NULL;NULL;1
+щебень;NULL;NULL;NULL;1
